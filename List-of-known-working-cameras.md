@@ -1,0 +1,17 @@
+If you have a camera that isn't on this list please add it.
+
+Please use the following format:
+Brand / Model / Type / Resolution / OS it works on
+
+***
+
+Working
+-------------
+Microsoft / Kinect / Hybrid / 640x480 / Windows, Mac, Linux
+Rosewill / RXS-3211 / IP Camera / 640 x 480 / Not Applicable
+TP-Link / TL-SC3430 / IP Camera / 1.3 Megapixel / Not Applicable
+Kodak / D101 / USB / 640 x 480 / Windows, Mac, Linux
+
+
+Not Working
+----------------
