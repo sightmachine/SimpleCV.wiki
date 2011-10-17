@@ -4,3 +4,6 @@ SimpleCV documentation can be found at:
 
 The mailing list can be found at:
 [SimpleCV Google Group](http://groups.google.com/group/simplecv)
+
+The wiki can be found at:
+[SimpleCV WIKI](https://github.com/ingenuitas/SimpleCV/wiki/_pages)
