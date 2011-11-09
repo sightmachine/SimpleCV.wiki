@@ -2,3 +2,4 @@
 * [Amsterdam Library of Objects Database](http://staff.science.uva.nl/~aloi/)
 * [Washington University](http://www.cs.washington.edu/research/imagedatabase/groundtruth/_tars.for.download/)
 * [Caltech Computational Vision Archive](http://www.vision.caltech.edu/html-files/archive.html)
+* [Huge List of many various types of image libraries](http://www.cs.cmu.edu/~cil/v-images.html)
