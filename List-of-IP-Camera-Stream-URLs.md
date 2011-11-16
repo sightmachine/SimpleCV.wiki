@@ -5,6 +5,7 @@ cam = JpegStreamCamera("http://username:pass@xxx.xxx.xxx.xxx/path/to/stream")
 
 ***
 Please use the format:
+
 Brand - Model - URL
 
 
