@@ -5,7 +5,7 @@ cam = JpegStreamCamera("http://username:pass@xxx.xxx.xxx.xxx/path/to/stream")
 
 ***
 * Camera Model: Trendnet - TVIP110W
-* Possible URL: http://<IP address>/cgi/mjpg/mjpeg.cgi
+** Possible URL: http://<IP address>/cgi/mjpg/mjpeg.cgi
 * Camera Model: NorthQ NQ-9006
 * Possible URL: http://<IP address>/img/mjpeg.cgi
 * Camera Model: Heden CAMH04IPWE
