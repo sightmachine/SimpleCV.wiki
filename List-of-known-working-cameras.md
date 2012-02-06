@@ -11,6 +11,8 @@ Working
 * Rosewill / RXS-3211 / IP Camera / 640 x 480 / Not Applicable
 * TP-Link / TL-SC3430 / IP Camera / 1.3 Megapixel / Not Applicable
 * Kodak / D101 / USB / 640 x 480 / Windows, Mac, Linux
+* Logitech / C910 / 1080p / Linux
+* Logitech / Webcam Pro 9000 / Windows, Mac, Linux
 
 
 Not Working
