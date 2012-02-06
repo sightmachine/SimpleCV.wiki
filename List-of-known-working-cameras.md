@@ -15,5 +15,7 @@ Working
 * Logitech / Webcam Pro 9000 / Windows, Mac, Linux
 
 
+**Note: We have not been able to get a logitech to not work.
+
 Not Working
 ----------------
