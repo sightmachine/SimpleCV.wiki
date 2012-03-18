@@ -19,3 +19,4 @@ Working
 
 Not Working
 ----------------
+* Hp dv6-3043tx Webcam
