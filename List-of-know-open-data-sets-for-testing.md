@@ -8,3 +8,4 @@
 * [Big list of mammography images] (http://marathon.csee.usf.edu/Mammography/Database.html)
 * [Very popular videos for detecting features] (http://itee.uq.edu.au/~shenht/UQ_VIDEO/)
 * [LFW Face Database] (http://vis-www.cs.umass.edu/lfw/)
+* [Caltech 101 Dataset] (http://www.vision.caltech.edu/Image_Datasets/Caltech101/)
