@@ -9,3 +9,12 @@
 * [Very popular videos for detecting features] (http://itee.uq.edu.au/~shenht/UQ_VIDEO/)
 * [LFW Face Database] (http://vis-www.cs.umass.edu/lfw/)
 * [Caltech 101 Dataset] (http://www.vision.caltech.edu/Image_Datasets/Caltech101/)
+* Caltech 256
+* Pascal VOC
+* CIFAR 10 / CIFAR 100
+* ImageNet
+* Standford Background
+* NYU Depth dataset
+* LabelMe
+* SiftFlow Dataset
+* SUN Image Database
