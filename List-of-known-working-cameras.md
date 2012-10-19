@@ -13,6 +13,7 @@ Working
 * Kodak / D101 / USB / 640 x 480 / Windows, Mac, Linux
 * Logitech / C910 / 1080p / Linux
 * Logitech / Webcam Pro 9000 / Windows, Mac, Linux
+* NetFlex X193UA Webcam / Manual Focus / USB2.0 Camera / 3200x2400 max / Mac, Windows
 
 
 **Note: We have not been able to get a logitech to not work.
