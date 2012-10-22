@@ -9,7 +9,7 @@
 * [Very popular videos for detecting features] (http://itee.uq.edu.au/~shenht/UQ_VIDEO/)
 * [LFW Face Database] (http://vis-www.cs.umass.edu/lfw/)
 * [Caltech 101 Dataset] (http://www.vision.caltech.edu/Image_Datasets/Caltech101/)
-* [PASCAL Object Recognition Database Collection](http://pascallin.ecs.soton.ac.uk/challenges/VOC/databases.html -- great data set. 
+* [PASCAL Object Recognition Database Collection](http://pascallin.ecs.soton.ac.uk/challenges/VOC/databases.html) -- great data set. 
 * Caltech 256
 * Pascal VOC
 * CIFAR 10 / CIFAR 100
