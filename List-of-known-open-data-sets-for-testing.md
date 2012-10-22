@@ -10,12 +10,12 @@
 * [LFW Face Database] (http://vis-www.cs.umass.edu/lfw/)
 * [Caltech 101 Dataset] (http://www.vision.caltech.edu/Image_Datasets/Caltech101/)
 * [PASCAL Object Recognition Database Collection](http://pascallin.ecs.soton.ac.uk/challenges/VOC/databases.html) -- great data set. 
-* Caltech 256
-* Pascal VOC
-* CIFAR 10 / CIFAR 100
-* ImageNet
-* Standford Background
-* NYU Depth dataset
-* LabelMe
-* SiftFlow Dataset
-* SUN Image Database
+* [LabelMe](http://labelme.csail.mit.edu/Release3.0/)
+* [ImageNet](http://www.image-net.org/)
+* [Caltech 256](http://www.vision.caltech.edu/Image_Datasets/Caltech256/)
+* [CIFAR 10 / CIFAR 100](http://www.cs.utoronto.ca/~kriz/cifar.html)
+* [Standford Background](http://dags.stanford.edu/projects/scenedataset.html)
+* [NYU Depth dataset](http://cs.nyu.edu/~silberman/datasets/nyu_depth_v2.html)
+* [SiftFlow Dataset](http://www.cs.unc.edu/~jtighe/Papers/ECCV10/)
+* [SUN Image Database](http://groups.csail.mit.edu/vision/SUN/)
+* [MIT Indoor Scene Dataset](http://web.mit.edu/torralba/www/indoor.html)
