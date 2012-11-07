@@ -21,3 +21,4 @@ Working
 Not Working
 ----------------
 * Hp dv6-3043tx Webcam
+* Blue Microphone Eyeball 2.0, http://www.bluemic.com/eyeball/
