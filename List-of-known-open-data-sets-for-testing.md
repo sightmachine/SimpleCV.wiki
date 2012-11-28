@@ -19,3 +19,4 @@
 * [SiftFlow Dataset](http://www.cs.unc.edu/~jtighe/Papers/ECCV10/)
 * [SUN Image Database](http://groups.csail.mit.edu/vision/SUN/)
 * [MIT Indoor Scene Dataset](http://web.mit.edu/torralba/www/indoor.html)
+* [Robotic 3D Scan Dataset] (http://kos.informatik.uni-osnabrueck.de/3Dscans/)
