@@ -20,3 +20,4 @@
 * [SUN Image Database](http://groups.csail.mit.edu/vision/SUN/)
 * [MIT Indoor Scene Dataset](http://web.mit.edu/torralba/www/indoor.html)
 * [Robotic 3D Scan Dataset] (http://kos.informatik.uni-osnabrueck.de/3Dscans/)
+* [Technical University Graz has a nice collection.] (http://www.icg.tugraz.at/Members/hayko/dataset-overview)
