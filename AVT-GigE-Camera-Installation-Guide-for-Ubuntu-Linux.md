@@ -18,7 +18,7 @@ This guide will show you how to add GigE AVT Camera Support for SimpleCV under U
 
 * Extract the AVT SDK 
 ```
-tar -xvf AVT_GigE_SDK_Linux.tgz)
+tar -xvf AVT_GigE_SDK_Linux.tgz
 ```
 
 * Copy the needed include files and libraries to somewhere the compiler can find them:
@@ -39,7 +39,7 @@ sudo emacs /etc/ld.so.conf &
 ```
 To your ld.so.conf file add the following line:
 ```
-/usr/local/lib/usr/local/lib
+/usr/local/lib
 ```
 Now, finally, do the following so that the OS knows about the new library files and can decode them
 ``` 
