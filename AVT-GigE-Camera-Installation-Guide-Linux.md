@@ -1,4 +1,13 @@
+# Overview 
 
+This guide will show you how to add GigE AVT Camera Support for SimpleCV under Ubuntu Linux. The steps are roughly as follows:
+
+1. Download and copy the AVT drivers to proper paths.
+2. Add a network connection for the camera.
+3. Test that camera drivers function properly.
+4. Test that camera works appropriately in SimpleCV.
+
+# Setup Procedure
 
 * [Download the AVT SDK] 
 (http://www.alliedvisiontec.com/fileadmin/content/PDF/Software/Prosilica_software/Prosilica_SDK/AVT_GigE_SDK_Linux.tgz)
@@ -49,16 +58,19 @@ sudo apt-get install  libwxbase2.8-dev libwxgtk2.8-dev
 ```
 Change to the sdk directory, we're going to build the sample viewer app:
 ```
-cd ~/AVT\ GigE\ SDK/examples
-./Viewer
+cd ~/AVT\ GigE\ SDK/bin-pc/[x86, x64]/
+./SampleViewer
 ```
+A little window should pop up. To test the camera click the little eye icon. Here is an example:
+![SampleViewer Running](http://i.imgur.com/JJuYt.jpg)
+Now close the SampleViewer so SimpleCV can grab the camera. 
 
-* Fire up SimpleCV
+* Fire up SimpleCV and test that it is working.
 ```
 SimpleCV 1:> cam = AVTCamera()
 SimpleCV 2:> cam.getImage().show()
 ```
-If everything worked correctly.
+If everything worked correctly you should see an image. 
 
 * If you see an error saying :
 
