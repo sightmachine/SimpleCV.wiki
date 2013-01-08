@@ -18,11 +18,15 @@ sudo cp * /usr/local/lib/
 cd ../../../bin-pc/[x86, x64]
 sudo cp *.so /usr/local/lib/
 ```
-You may need to edit your /etc/ld.so.conf to include /usr/local/lib if it doesn't do so already. Fire up your favorite text editor on /etc/ld.so.conf.  E.g.
+You may need to edit your /etc/ld.so.conf to include /usr/local/lib if it doesn't do so already. Fire up your favorite text editor on the file /etc/ld.so.conf.  E.g.
 ```
 sudo emacs /etc/ld.so.conf &
 ```
-Now do the following so that the OS knows about the new library files and can decode them
+To your ld.so.conf file add the following line:
+```
+/usr/local/lib/usr/local/lib
+```
+Now, finally, do the following so that the OS knows about the new library files and can decode them
 ``` 
 sudo ldconfig
 sudo apt-get install libjpeg62
