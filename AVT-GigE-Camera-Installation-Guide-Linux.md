@@ -1,3 +1,5 @@
+
+
 * [Download the AVT SDK] 
 (http://www.alliedvisiontec.com/fileadmin/content/PDF/Software/Prosilica_software/Prosilica_SDK/AVT_GigE_SDK_Linux.tgz)
 
@@ -33,8 +35,11 @@ sudo apt-get install libjpeg62
 ```
 
 * Now you need to add the wired network connection that the camera will run on. Click on the Ubuntu network connection icon in the top left part of the screen. It looks like this:
-
-
+![Networking](http://i.imgur.com/fnvhy.jpg)
+Click "Edit Connections at the bottom of the page, and click on the "wired" tab on the menu that opens up. That looks like this:
+![Wired Tab](http://i.imgur.com/K7xA2h.jpg)
+Click on the "Add" button to add a new wired connection. Click on the "IPv4 Tab" and from the method drop down select "Link-Local Only." Then click "Save." 
+![Add an IPv4 Link-Local](http://i.imgur.com/pFiiGh.jpg)
 
 * Test the installation with the AVT Viewer. At this stage the system has the PvAPI sdk installed so that the compiler and linker can find everything, but we cannot yet build the example viewer application.
 Building the SampleViewer application:
