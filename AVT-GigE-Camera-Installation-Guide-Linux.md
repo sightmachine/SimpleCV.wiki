@@ -28,7 +28,8 @@ sudo ldconfig
 sudo apt-get install libjpeg62
 ```
 
-* Now to get the Prosilica GiG-E Camera on the network the camera interface has to be configured. Please open System/Preferences/Network Configuration and edit the configuration of the interface where the camera is connected to. On the first tab Wired you have to set the MTU to 9000, and at the third tab IPv4 Settings you have to set the Method to manual, the Address to 169.254.1.1, the Mask to 16 and the Gateway to 169.254.1.2.
+* Now you need to add the wired network connection that the camera will run on. Click on the Ubuntu network connection icon in the top left part of the screen. It looks like this:
+
 
 
 * Test the installation with the AVT Viewer. At this stage the system has the PvAPI sdk installed so that the compiler and linker can find everything, but we cannot yet build the example viewer application.
@@ -52,6 +53,29 @@ If everything worked correctly.
 
 * If you see an error saying :
 
+```python 
+SimpleCV:1> cam = AVTCamera()
+---------------------------------------------------------------------------
+OSError                                   Traceback (most recent call last)
+/home/kscottz/SimpleCV/SimpleCV/Shell/Shell.pyc in <module>()
+----> 1 cam = AVTCamera()
+
+/home/kscottz/SimpleCV/SimpleCV/Camera.pyc in __init__(self, camera_id, properties)
+   2414             self.dll = ct.CDLL("libPvAPI.dylib", ct.RTLD_GLOBAL)
+   2415         else:
+-> 2416             self.dll = ct.CDLL("libPvAPI.so")
+   2417 
+   2418         self.dll.PvInitialize()
+
+/usr/lib/python2.7/ctypes/__init__.pyc in __init__(self, name, mode, handle, use_errno, use_last_error)
+    363 
+    364         if handle is None:
+--> 365             self._handle = _dlopen(self._name, mode)
+    366         else:
+    367             self._handle = handle
+
+OSError: libPvAPI.so: cannot open shared object file: No such file or directory
+```
 For some reason some Linux systems don't like to look in /usr/local/lib for shared library files. What we can do to fix this is add it to your LD_LIBRARY_PATH environment variable. Try doing the following:
 ```
 export LD_LIBRARY_PATH=/usr/local/lib
