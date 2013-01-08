@@ -47,7 +47,7 @@ sudo ldconfig
 sudo apt-get install libjpeg62
 ```
 
-* Now you need to add the wired network connection that the camera will run on. Click on the Ubuntu network connection icon in the top left part of the screen. It looks like this:
+* You can skip this step if your camera and computer are already on the same network, but it's sometimes useful to connect the camera directly.  If you want to do that, you need to add the wired network connection that the camera will run on. Click on the Ubuntu network connection icon in the top left part of the screen. It looks like this:
 ![Networking](http://i.imgur.com/fnvhy.jpg)
 Click "Edit Connections at the bottom of the page, and click on the "wired" tab on the menu that opens up. That looks like this:
 ![Wired Tab](http://i.imgur.com/K7xA2h.jpg)
