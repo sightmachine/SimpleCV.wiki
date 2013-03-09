@@ -61,24 +61,27 @@ Sometimes it takes days to work on a particular code, but at the end of the day 
 If you feel that your code is working properly and is ready to be pushed in SimpleCV repository, you need to send a pull request.
 Go to your clone page on GitHub.
 
-Change your branch to `ML-Module1` using the drop down.
+**Change your branch to `ML-Module1` using the drop down.**
 
 ![Chenge Branch](http://farm9.staticflickr.com/8099/8540382119_3099bfc51b_c.jpg)
 
+---------------------------------------------------
 
-Click on Pull Request.
+**Click on Pull Request.**
 
 ![Pull Request](http://farm9.staticflickr.com/8526/8541494370_c14af5c9d2_c.jpg)
 
+----------------------------------------------------
 
-You will get a new page where you should write down about your pull request and explain about it in brief.
+**You will get a new page where you should write down about your pull request and explain about it in brief.**
 
 ![Pull Description](http://farm9.staticflickr.com/8252/8541501388_245af29bf4_c.jpg)
 
+-------------------------------------------------------
 
-After that hit Send Pull Request.
+**After that hit Send Pull Request.**
 
 ![Send Pull](http://farm9.staticflickr.com/8242/8541505486_9bb76a4353_c.jpg)
 
-
+----------------------------------------------------------
 Congrats! You have successfully send your first pull request to SimpleCV. Now, wait for them to review your request and merge your code.
