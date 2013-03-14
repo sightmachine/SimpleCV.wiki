@@ -14,6 +14,7 @@ Working
 * Logitech / C910 / 1080p / Linux
 * Logitech / Webcam Pro 9000 / Windows, Mac, Linux
 * NetFlex / X193UA Webcam / USB2.0 Camera / 3200x2400 max / Mac, Windows
+* GearHead / WCF2750HD series / USB2.0 Webcam / 5MP, max 1280 x 1024 / Linux
 
 
 **Note: We have not been able to get a logitech to not work.
