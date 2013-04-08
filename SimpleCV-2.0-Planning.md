@@ -41,7 +41,13 @@ Enabled | Name
 
 visit simplecv.org/modules to find more
 > simplecv module enable Keypoints
-> simplecv: keypoint module enabled
+keypoint module enabled
+> simplecv module list
+Available modules on system:
+Enabled | Name
+----------------------------------
+   x    | Keypoints
+   x    | image operations
 ```
 
 Others advantages to this system is that modules will be required to include unit test, performance scripts,
