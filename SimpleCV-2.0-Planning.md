@@ -29,5 +29,21 @@ For example:
 ```
 
 
+SimpleCV Core could also use a configuration file to determine what plugins it should enable or disable. There could always be a shell command to read / write this file to ensure file is correct syntax (whether it be yaml, ini file, etc).
+
+```
+> simplecv module list
+Available modules on system:
+Enabled | Name
+----------------------------------
+        | Keypoints
+   x    | image operations
+
+visit simplecv.org/modules to find more
+> simplecv module enable Keypoints
+> simplecv: keypoint module enabled
+```
+
+
 
 
