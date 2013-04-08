@@ -44,6 +44,8 @@ visit simplecv.org/modules to find more
 > simplecv: keypoint module enabled
 ```
 
+Others advantages to this system is that modules will be required to include unit test, performance scripts,
+as well as continuous integration support with something like Travis-CI (https://travis-ci.org).
 
 ## Functions
 
@@ -58,7 +60,6 @@ I think this would be useful in the case of backward compatibility in the future
 ```
 
 This way also allows multiple keywords to share the same value, so in the case of backward compatibility.
-
 
 
 
