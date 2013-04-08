@@ -45,5 +45,20 @@ visit simplecv.org/modules to find more
 ```
 
 
+## Functions
+
+Not 100% sure on this, but I think I would like to force the use of *args, **kwargs to every function call.
+I think this would be useful in the case of backward compatibility in the future (if that makes sense).  For example, if we move to a modular system, and modules start to become interdependent (like the keypoint module depends on the image operations module to be installed), how can you ensure keyword parameters don't change, change order, etc.  Using args,kwargs method you will never have to worry about parameter position. Although it does require you to pass keywords when calling the functions it still allows for defaults to be set if the keyword argument isn't passed it. It basically kills the ability to do something like:
+
+```
+> #old way
+> img.binarize(50)
+> #suggested new way
+> img.binarize(size=50)
+```
+
+This way also allows multiple keywords to share the same value, so in the case of backward compatibility.
+
+
 
 
