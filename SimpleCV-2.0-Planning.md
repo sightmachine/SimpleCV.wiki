@@ -62,4 +62,17 @@ I think this would be useful in the case of backward compatibility in the future
 This way also allows multiple keywords to share the same value, so in the case of backward compatibility.
 
 
+## Performance
 
+I would like to make SimpleCV 2.0 framework make much more use of things like multiprocessing module. Although most of the existing 1.x stuff is doable in realtime (~30fps), it could run so much faster if things were parallelized across the multiple cores that are available on most existing systems.
+
+It would eventually be nice to get support for OpenCL as well, but much of the existing code base could be greatly improved with multiprocessing as well as replacing parts of code where for loops existing that could probably be generators, list comprehensions, maps, etc.
+
+
+
+
+
+
+## Conclusion
+
+The new simplecv 2.0 framework will require a quite a bit of system rewrite from how the existing 1.x version works.  Although it will be a lot of work I believe it will be worth the effort.  I don't think all of the existing 1.x base will have to disappear, there will just be a lot of shifting code around from existing core functions to modules.
