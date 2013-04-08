@@ -8,9 +8,26 @@ The main changes for SimpleCV 2.0 is to make it a true modular framework.  The w
 ## The plugin system:
 I envision the plugin system working similiar to how the flask web framework functions (ref: https://github.com/mitsuhiko/flask/blob/master/flask/exthook.py).  That exact code could probably be borrowed.  When SimpleCV loads it will use the same convention that flask uses with python system installed module with prefix "simplecv_".  These module files will be functions that will at as hooks into the simplecv core functions.  For example, the keypoint matching stuff would live in a module, each function would 'hook' into the core functionality like image by prefixing the function name with "image_". So the module would look something like:
 
+```
 def image_findKeypoints(*args, **kwargs):
    # find keypoint code here
+```
 
-The module system would then know to monkey patch this onto the Image class, and when you had the module installed it would automatically
+The module system would then know to monkey patch this onto the Image class, and when you had the module installed it would automatically append to the Image object.
+
+For example:
+
+```
+> # Without keypoint module enabled
+> img = Image('simplecv')
+> img.findKeypoints()
+> error: function doesn't exist
+> # With keypoint module enabled
+> img = Image('simplecv')
+> img.findKeypoints()
+> FeatureSet: 10 keypoints found
+```
+
+
 
 
