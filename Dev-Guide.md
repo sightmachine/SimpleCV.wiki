@@ -2,7 +2,7 @@ This is a brief guide for beginner developers who would like to contribute to Si
 
 ### Step 1. Fork SimpleCV repository.
 
-Go to [SimpleCV Repository](https://github.com/ingenuitas/SimpleCV) and click on Fork.
+Go to [SimpleCV Repository](https://github.com/sightmachine/SimpleCV) and click on Fork.
 ![Fork SimpleCV](http://i.imgur.com/b9IIocT.jpg)
 
 ### Step 2. Clone your fork.
@@ -17,7 +17,7 @@ After successfully forking SimpleCV repository, you need to make a clone of your
 After setting up the repository on your local machine, you need to configure your remote settings so as to be able to fetch regular updates and push your code.
 
     cd SimpleCV
-    git remote add upstream https://github.com/ingenuitas/SimpleCV.git
+    git remote add upstream https://github.com/sightmachine/SimpleCV.git
 Now, you have added remote.
 
 Make sure that you are in `develop` branch by `git checkout develop`
