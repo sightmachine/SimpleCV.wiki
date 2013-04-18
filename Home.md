@@ -6,7 +6,7 @@ The mailing list can be found at:
 [SimpleCV Google Group](http://groups.google.com/group/simplecv)
 
 The wiki can be found at:
-[SimpleCV WIKI](https://github.com/ingenuitas/SimpleCV/wiki/_pages)
+[SimpleCV WIKI](https://github.com/sightmachine/SimpleCV/wiki/_pages)
 
 The Developer Guide (for Beginners) can be found at:
-[SimpleCV Dev Guide](https://github.com/ingenuitas/SimpleCV/wiki/Dev-Guide)
+[SimpleCV Dev Guide](https://github.com/sightmachine/SimpleCV/wiki/Dev-Guide)
