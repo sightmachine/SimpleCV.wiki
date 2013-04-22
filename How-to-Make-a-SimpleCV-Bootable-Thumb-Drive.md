@@ -1,6 +1,6 @@
 SimpleCV has a lot of dependencies and it can take a lot of time to set up correctly. We realize that this can be a huge problem if you just want to start coding, and make it really hard to run a SimpleCV class. For this reason we created a SimpleCV bootable iso that runs from a thumb drive/usb key/dongle. This bootable disk runs the latest version of Ubuntu with Python, SimpleCV, and has most of the SimpleCV optional libraries pre-installed. 
 
-1. The first step to creating your bootable disk is to download the SimpleCV bootable disk ISO. [You can     download the ISO here](https://github.com/downloads/ingenuitas/SimpleCV/SimpleCV_Ubuntu_Live.iso). The ISO is pretty big (~1.3gigs) so it will take awhile. 
+1. The first step to creating your bootable disk is to download the SimpleCV bootable disk ISO. [You can     download the ISO here](https://github.com/downloads/sightmachine/SimpleCV/SimpleCV_Ubuntu_Live.iso). The ISO is pretty big (~1.3gigs) so it will take awhile. 
 
 2. Download and install [UNetBootin](http://unetbootin.sourceforge.net/) (there are versions for Linux, OSX, and Windows).
 
