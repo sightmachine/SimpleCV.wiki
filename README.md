@@ -72,7 +72,9 @@ Barcode reading:
 Videos - Tutorials and Demos
 ---------------------------
 Video tutorials and demos can be found at:
-http://www.youtube.com/user/IngenuitasOfficial
+* YouTube channel http://www.youtube.com/user/SightMachine 
+* Project Videos page http://www.simplecv.org/learn/videos.html
+* Tutorials page http://www.simplecv.org/learn/tutorials.html
 
 or check out:
 http://www.simplecv.org
@@ -90,4 +92,3 @@ To run the SimpleCV shell, from the installation directory type:
 
     python simplecv.py 
     
-
