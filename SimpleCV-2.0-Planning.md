@@ -74,6 +74,20 @@ I would like to make SimpleCV 2.0 framework make much more use of things like mu
 
 It would eventually be nice to get support for OpenCL as well, but much of the existing code base could be greatly improved with multiprocessing as well as replacing parts of code where for loops existing that could probably be generators, list comprehensions, maps, etc.
 
+## Changes to Feature and Feature Hierarchy 
+
+The feature class will be reworked to include all drawable objects and a larger number of features than are currently supported. For example drawing a rectangle will change from:
+
+    img.drawRectangle(x,y,w,h)
+
+To something like:
+
+    rect = Rectangle(roi=(x,y,w,h),color=Color.RED,img=myImg)
+    rect.draw() # draw the rectangle manually
+    rect.crop().show()
+    img.drawObjects() # image knows about attached features. 
+
+For 2.0 the new ROI class functionality will move up to the feature class and all ROIs will be features (e.g. you can create a feature that is simply an ROI and then call crop). The base feature class will also provide an interface to all basic graphics operations such as scale, translate, rotate, etc. The base feature class should also support some abstract notions of position to improve filtering (e.g. above, below, left, right, on edge, centered, contains, does not contain, etc). Additionally the base feature class will support some basic notions of collections, such as splitting and merging which return a new Feature, but are non-destructive to the original feature.  As a general rule all features will use lazy evaluaition for hefty computations (similar to many of the blob methods). 
 
 ## Rendering System
 
