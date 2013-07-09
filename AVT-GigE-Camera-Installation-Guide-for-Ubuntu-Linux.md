@@ -35,7 +35,7 @@ sudo cp *.so /usr/local/lib/
 ```
 You may need to edit your /etc/ld.so.conf to include /usr/local/lib if it doesn't do so already. Fire up your favorite text editor on the file /etc/ld.so.conf.  E.g.
 ```
-sudo emacs /etc/ld.so.conf &
+sudo vim /etc/ld.so.conf &
 ```
 To your ld.so.conf file add the following line:
 ```
