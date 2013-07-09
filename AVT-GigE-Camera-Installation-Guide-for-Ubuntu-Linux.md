@@ -24,7 +24,7 @@ tar -xvf AVT_GigE_SDK_Linux.tgz
 * Copy the needed include files and libraries to somewhere the compiler can find them:
 ```
 cd AVT\ GigE\ SDK/inc-pc
-sudo cp * /usr/local/include/
+sudo cp -R * /usr/local/include/
 ```
 * Next you need to choose the libraries that appropriate for your system (e.g. x86, x64, arm etc.)
 ```
