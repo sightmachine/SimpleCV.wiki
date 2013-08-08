@@ -41,7 +41,6 @@ Data manipulation
 - pandas included for rolling window/groupby
 - scikits for ML
 - basic SP recipes (eg findpeaks, wrap scipy cookbook stuff)
-- 
 
 Distribution
 - build on top of OpenCV + anaconda
