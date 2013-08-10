@@ -9,8 +9,8 @@ não funcionará, usando pyqt, a menos que, se faça.
      ipl_image+=ipl_image.applyLayers()
 
 ficando assim:
-
-def show_frame(self):
+`
+`def show_frame(self):
         ipl_image = self.webcam.getImage()
         ipl_image.dl().circle((150, 75), 50, Color.RED, filled = True)
         ipl_image+=ipl_image.applyLayers()
