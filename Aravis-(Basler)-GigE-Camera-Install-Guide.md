@@ -13,51 +13,51 @@ Install prerequisites:
 
 Clone the Sight Machine aravis repo:
 
-git clone https://github.com/sightmachine/aravis.git
-cd aravis
-./autogen.sh
-./configure --enable-viewer --enable-gst-plugin --enable-introspection=yes
-make
-sudo make install
+    git clone https://github.com/sightmachine/aravis.git
+    cd aravis
+    ./autogen.sh
+    ./configure --enable-viewer --enable-gst-plugin --enable-introspection=yes
+    make
+    sudo make install
 
 
 To test it, make sure your camera is plugged in, then:
 
-cd test/python
-./launch arv-camera-test.py 
+    cd test/python
+    ./launch arv-camera-test.py 
 
 
 You should see output similar to the following:
 
-Camera vendor : Basler
-Camera model  : acA1300-30gc
-Camera id     : 21343333
-ROI           : 128x128 at 0,0
-Payload       : 16384
-Pixel format  : Mono8
-Start acquisition
-Acquisition
-<Buffer object at 0x1844690 (ArvBuffer at 0x1e39900)>
-<Buffer object at 0x18446e0 (ArvBuffer at 0x1e399e0)>
-<Buffer object at 0x1844690 (ArvBuffer at 0x1e39a50)>
-<Buffer object at 0x18446e0 (ArvBuffer at 0x1e39ac0)>
-<Buffer object at 0x1844690 (ArvBuffer at 0x1e39b30)>
-<Buffer object at 0x18446e0 (ArvBuffer at 0x1e50c00)>
-<Buffer object at 0x1844690 (ArvBuffer at 0x1e50c70)>
-<Buffer object at 0x18446e0 (ArvBuffer at 0x1e50ce0)>
-<Buffer object at 0x1844690 (ArvBuffer at 0x1e50d50)>
-<Buffer object at 0x18446e0 (ArvBuffer at 0x1e50dc0)>
-<Buffer object at 0x1844690 (ArvBuffer at 0x1e39900)>
-<Buffer object at 0x18446e0 (ArvBuffer at 0x1e399e0)>
-<Buffer object at 0x1844690 (ArvBuffer at 0x1e39a50)>
-<Buffer object at 0x18446e0 (ArvBuffer at 0x1e39ac0)>
-<Buffer object at 0x1844690 (ArvBuffer at 0x1e39b30)>
-<Buffer object at 0x18446e0 (ArvBuffer at 0x1e50c00)>
-<Buffer object at 0x1844690 (ArvBuffer at 0x1e50c70)>
-<Buffer object at 0x18446e0 (ArvBuffer at 0x1e50ce0)>
-<Buffer object at 0x1844690 (ArvBuffer at 0x1e50d50)>
-<Buffer object at 0x18446e0 (ArvBuffer at 0x1e50dc0)>
-Stop acquisition
+_Camera vendor : Basler_
+_Camera model  : acA1300-30gc_
+_Camera id     : 21343333_
+_ROI           : 128x128 at 0,0_
+_Payload       : 16384_
+_Pixel format  : Mono8_
+_Start acquisition_
+_Acquisition_
+_<Buffer object at 0x1844690 (ArvBuffer at 0x1e39900)>_
+_<Buffer object at 0x18446e0 (ArvBuffer at 0x1e399e0)>_
+_<Buffer object at 0x1844690 (ArvBuffer at 0x1e39a50)>_
+_<Buffer object at 0x18446e0 (ArvBuffer at 0x1e39ac0)>_
+_<Buffer object at 0x1844690 (ArvBuffer at 0x1e39b30)>_
+_<Buffer object at 0x18446e0 (ArvBuffer at 0x1e50c00)>_
+_<Buffer object at 0x1844690 (ArvBuffer at 0x1e50c70)>_
+_<Buffer object at 0x18446e0 (ArvBuffer at 0x1e50ce0)>_
+_<Buffer object at 0x1844690 (ArvBuffer at 0x1e50d50)>_
+_<Buffer object at 0x18446e0 (ArvBuffer at 0x1e50dc0)>_
+_<Buffer object at 0x1844690 (ArvBuffer at 0x1e39900)>_
+_<Buffer object at 0x18446e0 (ArvBuffer at 0x1e399e0)>_
+_<Buffer object at 0x1844690 (ArvBuffer at 0x1e39a50)>_
+_<Buffer object at 0x18446e0 (ArvBuffer at 0x1e39ac0)>_
+_<Buffer object at 0x1844690 (ArvBuffer at 0x1e39b30)>_
+_<Buffer object at 0x18446e0 (ArvBuffer at 0x1e50c00)>_
+_<Buffer object at 0x1844690 (ArvBuffer at 0x1e50c70)>_
+_<Buffer object at 0x18446e0 (ArvBuffer at 0x1e50ce0)>_
+_<Buffer object at 0x1844690 (ArvBuffer at 0x1e50d50)>_
+_<Buffer object at 0x18446e0 (ArvBuffer at 0x1e50dc0)>_
+_Stop acquisition_
 
 
 
@@ -66,8 +66,8 @@ Now you know the python bindings built correctly.
 
 If you want to use the Camera within SimpleCV it will need the environment variables setup correctly.  To do this you may need to add the static path, or from the aravis directory run:
 
-export GI_TYPELIB_PATH=$GI_TYPELIB_PATH:../../src
-export LD_LIBRARY_PATH=../../src/.libs
+    export GI_TYPELIB_PATH=$GI_TYPELIB_PATH:../../src
+    export LD_LIBRARY_PATH=../../src/.libs
 
 
 These can also be set in your .bashrc file so they load every time, could be set dynamically from within python, but keep in mind if you use the above that it has to be ran from the aravis directory. Other best practice maybe to copy the aravis folder to something like: /usr/local/share/ and then link the full path in your export.
