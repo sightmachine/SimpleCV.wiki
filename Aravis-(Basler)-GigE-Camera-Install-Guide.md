@@ -29,36 +29,35 @@ To test it, make sure your camera is plugged in, then:
 
 You should see output similar to the following:
 
-_Camera vendor : Basler_
-_Camera model  : acA1300-30gc_
-_Camera id     : 21343333_
-_ROI           : 128x128 at 0,0_
-_Payload       : 16384_
-_Pixel format  : Mono8_
-_Start acquisition_
-_Acquisition_
-_<Buffer object at 0x1844690 (ArvBuffer at 0x1e39900)>_
-_<Buffer object at 0x18446e0 (ArvBuffer at 0x1e399e0)>_
-_<Buffer object at 0x1844690 (ArvBuffer at 0x1e39a50)>_
-_<Buffer object at 0x18446e0 (ArvBuffer at 0x1e39ac0)>_
-_<Buffer object at 0x1844690 (ArvBuffer at 0x1e39b30)>_
-_<Buffer object at 0x18446e0 (ArvBuffer at 0x1e50c00)>_
-_<Buffer object at 0x1844690 (ArvBuffer at 0x1e50c70)>_
-_<Buffer object at 0x18446e0 (ArvBuffer at 0x1e50ce0)>_
-_<Buffer object at 0x1844690 (ArvBuffer at 0x1e50d50)>_
-_<Buffer object at 0x18446e0 (ArvBuffer at 0x1e50dc0)>_
-_<Buffer object at 0x1844690 (ArvBuffer at 0x1e39900)>_
-_<Buffer object at 0x18446e0 (ArvBuffer at 0x1e399e0)>_
-_<Buffer object at 0x1844690 (ArvBuffer at 0x1e39a50)>_
-_<Buffer object at 0x18446e0 (ArvBuffer at 0x1e39ac0)>_
-_<Buffer object at 0x1844690 (ArvBuffer at 0x1e39b30)>_
-_<Buffer object at 0x18446e0 (ArvBuffer at 0x1e50c00)>_
-_<Buffer object at 0x1844690 (ArvBuffer at 0x1e50c70)>_
-_<Buffer object at 0x18446e0 (ArvBuffer at 0x1e50ce0)>_
-_<Buffer object at 0x1844690 (ArvBuffer at 0x1e50d50)>_
-_<Buffer object at 0x18446e0 (ArvBuffer at 0x1e50dc0)>_
-_Stop acquisition_
-
+    Camera vendor : Basler
+    Camera model  : acA1300-30gc
+    Camera id     : 21343333
+    ROI           : 128x128 at 0,0
+    Payload       : 16384
+    Pixel format  : Mono8
+    Start acquisition
+    Acquisition
+    <Buffer object at 0x1844690 (ArvBuffer at 0x1e39900)>
+    <Buffer object at 0x18446e0 (ArvBuffer at 0x1e399e0)>
+    <Buffer object at 0x1844690 (ArvBuffer at 0x1e39a50)>
+    <Buffer object at 0x18446e0 (ArvBuffer at 0x1e39ac0)>
+    <Buffer object at 0x1844690 (ArvBuffer at 0x1e39b30)>
+    <Buffer object at 0x18446e0 (ArvBuffer at 0x1e50c00)>
+    <Buffer object at 0x1844690 (ArvBuffer at 0x1e50c70)>
+    <Buffer object at 0x18446e0 (ArvBuffer at 0x1e50ce0)>
+    <Buffer object at 0x1844690 (ArvBuffer at 0x1e50d50)>
+    <Buffer object at 0x18446e0 (ArvBuffer at 0x1e50dc0)>
+    <Buffer object at 0x1844690 (ArvBuffer at 0x1e39900)>
+    <Buffer object at 0x18446e0 (ArvBuffer at 0x1e399e0)>
+    <Buffer object at 0x1844690 (ArvBuffer at 0x1e39a50)>
+    <Buffer object at 0x18446e0 (ArvBuffer at 0x1e39ac0)>
+    <Buffer object at 0x1844690 (ArvBuffer at 0x1e39b30)>
+    <Buffer object at 0x18446e0 (ArvBuffer at 0x1e50c00)>
+    <Buffer object at 0x1844690 (ArvBuffer at 0x1e50c70)>
+    <Buffer object at 0x18446e0 (ArvBuffer at 0x1e50ce0)>
+    <Buffer object at 0x1844690 (ArvBuffer at 0x1e50d50)>
+    <Buffer object at 0x18446e0 (ArvBuffer at 0x1e50dc0)>
+    Stop acquisition
 
 
 Now you know the python bindings built correctly.  
