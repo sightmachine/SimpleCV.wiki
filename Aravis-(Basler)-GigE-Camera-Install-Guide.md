@@ -8,7 +8,7 @@ _Note: This has only been tested on Ubuntu 12.04 (LTS)_
 
 Install prerequisites:
 
-    sudo apt-get install autoconf intltool libxml22-dev python-gobject-dev gobject-introspection gtk-doctools libgstreamer0.10-dev python-gst0.10-dev
+    sudo apt-get install autoconf intltool libxml2-dev python-gobject-dev gobject-introspection gtk-doc-tools libgstreamer0.10-dev python-gst0.10-dev
 
 
 Clone the Sight Machine aravis repo:
