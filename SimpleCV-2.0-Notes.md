@@ -33,6 +33,9 @@ Features:
 - "find" is a classmethod
 - contour as first class feature
 
+Helper Functions:
+- Operate on features not images (so not img.findLines, more line pointToLine(lines))
+
 Rendering
 - plugin based (SVG by default)
 - pygame optional
