@@ -32,6 +32,7 @@ Features:
 - lines
 - "find" is a classmethod
 - contour as first class feature
+- return empty featureset if nothing is found
 
 Helper Functions:
 - Operate on features not images (so not img.findLines, more line pointToLine(lines))
