@@ -22,3 +22,5 @@
 * [Robotic 3D Scan Dataset] (http://kos.informatik.uni-osnabrueck.de/3Dscans/)
 * [Technical University Graz has a nice collection.] (http://www.icg.tugraz.at/Members/hayko/dataset-overview)
 * [Kylberg Texture Dataset] (http://www.cb.uu.se/~gustaf/texture/)
+* [Street View House Numbers] (http://ufldl.stanford.edu/housenumbers/)
+
