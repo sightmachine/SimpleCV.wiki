@@ -22,4 +22,5 @@
 * [Technical University Graz has a nice collection.] (http://www.icg.tugraz.at/Members/hayko/dataset-overview)
 * [Kylberg Texture Dataset] (http://www.cb.uu.se/~gustaf/texture/)
 * [Street View House Numbers] (http://ufldl.stanford.edu/housenumbers/)
+* [Print Art - Art library for computer vision] (http://printart.isr.ist.utl.pt/)
 
