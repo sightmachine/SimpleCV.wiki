@@ -27,13 +27,21 @@ cd AVT\ GigE\ SDK/inc-pc
 sudo cp * /usr/local/include/
 ```
 * Next you need to choose the libraries that appropriate for your system (e.g. x86, x64, arm etc.)
+For 32-bit:
 ```
-cd ../lib-pc/[x86, x64]/4.4
+cd ../lib-pc/x86/4.4
 sudo cp * /usr/local/lib/
-cd ../../../bin-pc/[x86, x64]
+cd ../../../bin-pc/x86
 sudo cp *.so /usr/local/lib/
 sudo cp SampleViewer CLIpConfig /usr/bin
 ```
+For 64-bit:
+```
+cd ../lib-pc/x64/4.4
+sudo cp * /usr/local/lib/
+cd ../../../bin-pc/x64
+sudo cp *.so /usr/local/lib/
+sudo cp SampleViewer CLIpConfig /usr/bin
 You may need to edit your /etc/ld.so.conf to include /usr/local/lib if it doesn't do so already. Fire up your favorite text editor on the file /etc/ld.so.conf.  E.g.
 ```
 sudo vim /etc/ld.so.conf &
