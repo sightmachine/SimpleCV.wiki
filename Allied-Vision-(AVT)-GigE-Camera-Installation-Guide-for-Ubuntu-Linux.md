@@ -27,6 +27,7 @@ cd AVT\ GigE\ SDK/inc-pc
 sudo cp * /usr/local/include/
 ```
 * Next you need to choose the libraries that appropriate for your system (e.g. x86, x64, arm etc.)
+
 For 32-bit:
 ```
 cd ../lib-pc/x86/4.4
