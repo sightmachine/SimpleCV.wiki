@@ -16,7 +16,7 @@ cam = JpegStreamCamera("http://username:pass@xxx.xxx.xxx.xxx/path/to/stream")
 * Possible URL:  http://<IP address>//videostream.cgi
 * Camera Model: BlueStork BS-IPCAM-W
 * Possible URL:  http://<IP address>/mjpg/video.mjpg
-* Camera Model: Foscam FI8908W
+* Camera Model: Foscam FI8908W and F18918W
 * Possible URL:  http://<IP address>/videostream.cgi
 * Camera Model: D-Link DCS-900 & D-Link DCS-910
 * Possible URL:  http://<IP address>/mjpeg.cgi
