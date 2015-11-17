@@ -43,6 +43,7 @@ sudo cp * /usr/local/lib/
 cd ../../../bin-pc/x64
 sudo cp *.so /usr/local/lib/
 sudo cp SampleViewer CLIpConfig /usr/bin
+```
 You may need to edit your /etc/ld.so.conf to include /usr/local/lib if it doesn't do so already. Fire up your favorite text editor on the file /etc/ld.so.conf.  E.g.
 ```
 sudo vim /etc/ld.so.conf &
